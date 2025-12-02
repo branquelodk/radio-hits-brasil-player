@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rádio Hits Brasil — No ritmo que você gosta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="radio-container">
+    <header class="radio-header">
+      <div class="brand">
+        <h1>Rádio Hits Brasil</h1>
+        <p class="slogan">No ritmo que você gosta.</p>
+      </div>
+      <nav class="socials">
+        <a id="siteLink" href="https://xat.com/rhb" target="_blank" rel="noopener">Site</a>
+      </nav>
+    </header>
+
+    <section class="now-playing">
+      <div class="cover-wrap">
+        <img id="coverArt" src="cover-default.jpg" alt="Capa da música" />
+      </div>
+      <div class="track-info">
+        <h2>Agora tocando</h2>
+        <p id="trackTitle">Carregando...</p>
+        <p id="trackArtist"></p>
+      </div>
+    </section>
+
+    <!-- Visualizador de ondas -->
+    <div class="visualizer">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+
+    <section class="player-controls">
+      <audio id="audioPlayer" preload="none" crossorigin="anonymous"></audio>
+      <div class="controls-row">
+        <button id="playBtn" class="btn">▶️ Reproduzir</button>
+        <button id="pauseBtn" class="btn" disabled>⏸️ Pausar</button>
+        <label class="volume">
+          <span>🔊 Volume</span>
+          <input id="volumeRange" type="range" min="0" max="1" step="0.01" value="0.85" />
+        </label>
+        <button id="muteBtn" class="btn">🔇 Mutar</button>
+        <button id="shareBtn" class="btn">📲 Compartilhar</button>
+      </div>
+      <div class="status-row">
+        <span id="streamStatus">Conectando...</span>
+        <span id="listenerCount"></span>
+      </div>
+    </section>
+
+    <footer class="radio-footer">
+      <small>© Rádio Hits Brasil — No ritmo que você gosta.</small>
+    </footer>
+  </div>
+  <script src="player.js"></script>
+</body>
+</html>
